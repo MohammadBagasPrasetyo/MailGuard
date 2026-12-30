@@ -1,0 +1,20 @@
+Return-Path: <anna.putri@contoso-corp.example>
+Received: from mail.contoso-corp.example (mail.contoso-corp.example [203.0.113.10]) by mx.google.com with ESMTPS id a1si1234 for <budi@contoso-corp.example>; Mon, 30 Nov 2026 09:12:01 +0700 (WIB)
+Authentication-Results: mx.google.com; spf=pass (google.com: domain of anna.putri@contoso-corp.example designates 203.0.113.10 as permitted sender) smtp.mailfrom=anna.putri@contoso-corp.example; dkim=pass header.i=@contoso-corp.example header.s=s1; dmarc=pass (p=REJECT) header.from=contoso-corp.example
+From: Anna Putri <anna.putri@contoso-corp.example>
+To: Budi Santoso <budi@contoso-corp.example>
+Subject: Notulen rapat mingguan tim produk
+Date: Mon, 30 Nov 2026 09:11:50 +0700
+Message-ID: <20261130021150.abc123@contoso-corp.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Halo Budi,
+
+Berikut ringkasan rapat mingguan tadi pagi:
+1. Rilis versi 2.4 dijadwalkan hari Kamis.
+2. Tim QA menyelesaikan regression test.
+3. Mohon kirim laporan sprint sebelum Rabu sore.
+
+Terima kasih,
+Anna

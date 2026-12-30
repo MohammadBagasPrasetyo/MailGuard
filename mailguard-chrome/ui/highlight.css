@@ -1,0 +1,30 @@
+/*
+ * MailGuard highlighter-pen marks. Injected as a content-script stylesheet so
+ * no inline <style> is needed (page CSP cannot block it). Only the attribute
+ * MailGuard itself sets (data-mg-hl) and the highlights it registers are styled.
+ */
+
+/* ---- links: a marker stroke behind the anchor ---- */
+a[data-mg-hl] {
+  color: #111 !important;
+  text-decoration: underline wavy rgba(0, 0, 0, 0.55) 1px !important;
+  text-underline-offset: 2px !important;
+  padding: 0.05em 0.28em !important;
+  border-radius: 0.3em 0.8em 0.35em 0.75em !important;
+  -webkit-box-decoration-break: clone !important;
+  box-decoration-break: clone !important;
+}
+a[data-mg-hl="moderate"] {
+  background: linear-gradient(104deg, rgba(255, 233, 0, 0) 0.9%, rgba(255, 233, 0, 0.92) 2.4%, rgba(255, 221, 0, 0.78) 97%, rgba(255, 233, 0, 0) 99%) !important;
+}
+a[data-mg-hl="high"] {
+  background: linear-gradient(104deg, rgba(255, 159, 28, 0) 0.9%, rgba(255, 159, 28, 0.95) 2.4%, rgba(255, 140, 0, 0.82) 97%, rgba(255, 159, 28, 0) 99%) !important;
+}
+a[data-mg-hl="critical"] {
+  background: linear-gradient(104deg, rgba(255, 64, 129, 0) 0.9%, rgba(255, 64, 129, 0.95) 2.4%, rgba(255, 23, 68, 0.85) 97%, rgba(255, 64, 129, 0) 99%) !important;
+}
+
+/* ---- text: CSS Custom Highlight API (colour properties only) ---- */
+::highlight(mg-text-moderate) { background-color: rgba(255, 226, 0, 0.8); color: #111; }
+::highlight(mg-text-high)     { background-color: rgba(255, 150, 20, 0.82); color: #111; }
+::highlight(mg-text-critical) { background-color: rgba(255, 45, 105, 0.82); color: #111; }

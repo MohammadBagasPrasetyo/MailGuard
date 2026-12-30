@@ -1,0 +1,16 @@
+Return-Path: <bounces+9981@mail.contoso-cloud.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=mail.contoso-cloud.example; dkim=pass header.i=@contoso-cloud.example header.s=k1; dmarc=pass (p=REJECT) header.from=contoso-cloud.example
+From: Contoso Cloud Security <security@contoso-cloud.example>
+To: budi@contoso-corp.example
+Subject: Security alert: new sign-in to your account
+Date: Mon, 30 Nov 2026 15:20:00 +0700
+Message-ID: <sec-0008@contoso-cloud.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Hi Budi,</p>
+<p>We noticed a new sign-in to your account from Jakarta, Indonesia on Chrome.</p>
+<p>If this was you, no action is needed. If not, you can review recent activity and reset your password from your account page at <a href="https://accounts.contoso-cloud.example/security">https://accounts.contoso-cloud.example/security</a>.</p>
+<p>Contoso Cloud will never ask for your password or verification code by email.</p>
+</body></html>

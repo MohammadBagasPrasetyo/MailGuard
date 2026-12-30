@@ -1,0 +1,15 @@
+Return-Path: <info@klikbca-verifikasi.example>
+Authentication-Results: mx.google.com; spf=none smtp.mailfrom=klikbca-verifikasi.example; dkim=none; dmarc=none
+From: "Layanan BCA" <info@klikbca-verifikasi.example>
+To: budi@contoso-corp.example
+Subject: PENTING: Akun KlikBCA Anda diblokir, segera verifikasi
+Date: Mon, 30 Nov 2026 16:45:00 +0700
+Message-ID: <idbank-0010@klikbca-verifikasi.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Yth. Nasabah,</p>
+<p>Akun Anda akan diblokir dalam 24 jam. Segera verifikasi data dan masukkan kode OTP Anda untuk menghindari pemblokiran permanen.</p>
+<p><a href="http://klikbca-verifikasi.example/login">https://www.klikbca.com</a></p>
+</body></html>

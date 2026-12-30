@@ -1,0 +1,15 @@
+Return-Path: <support@xn--pypal-4ve.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=xn--pypal-4ve.example; dkim=pass header.i=@xn--pypal-4ve.example; dmarc=pass header.from=xn--pypal-4ve.example
+From: PayPal Support <support@xn--pypal-4ve.example>
+To: budi@contoso-corp.example
+Subject: Aktivitas mencurigakan pada akun Anda
+Date: Mon, 30 Nov 2026 12:15:00 +0700
+Message-ID: <homo-0005@xn--pypal-4ve.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Kami menemukan aktivitas mencurigakan. Silakan masuk untuk memverifikasi akun Anda.</p>
+<p><a href="https://xn--pypal-4ve.example/signin">Masuk ke akun Anda</a></p>
+<p><a href="https://paypa1-secure.top/login">paypal.com/signin</a></p>
+</body></html>

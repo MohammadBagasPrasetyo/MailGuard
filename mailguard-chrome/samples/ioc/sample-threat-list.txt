@@ -1,0 +1,16 @@
+# MailGuard sample threat list (synthetic - not real indicators)
+# One indicator per line: domain, URL, IPv4 or SHA-256/SHA-1 hash. Defanged forms are accepted.
+secure-verify-center.top
+*.klikbca-verifikasi.example
+invoice-center-docs[.]example
+hxxp://evil-landing[.]example/x
+http://deals-weekly-news.example/promo/claim
+7b570830b02f00ebb02bf2b4001bc0eda69c51a1d7e420b6cf82de2cdec95589
+90f206fef677ebc838434bbc9b83f0e82d093e52
+
+# The next lines are intentionally rejected by the importer's safety rails:
+google.com
+gmail.com
+report.pdf
+10.0.0.5
+this is not an indicator

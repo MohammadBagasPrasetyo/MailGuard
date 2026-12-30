@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MailGuard - Dasbor Keamanan</title>
+  <link rel="stylesheet" href="../ui/mailguard.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="mg">
+  <header class="db-top">
+    <svg class="db-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.5 12.2 2.3 2.3 4.7-4.9" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h1>MailGuard</h1><div class="mg-muted">Dasbor keamanan email</div></div>
+    <nav id="tabs" role="tablist" aria-label="Bagian dasbor"></nav>
+  </header>
+  <main id="view"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="../ui/report-view.js"></script>
+  <script src="../content/dom-features.js"></script>
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
