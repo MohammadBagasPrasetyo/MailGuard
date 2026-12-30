@@ -1,0 +1,16 @@
+Return-Path: <promo@deals-weekly-news.example>
+Authentication-Results: mx.google.com; spf=softfail smtp.mailfrom=deals-weekly-news.example; dkim=none; dmarc=none
+From: Weekly Deals <promo@deals-weekly-news.example>
+To: budi@contoso-corp.example
+Subject: Selamat! Anda terpilih menerima hadiah
+Date: Mon, 30 Nov 2026 11:00:00 +0700
+Message-ID: <promo-0004@deals-weekly-news.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<p>Anda terpilih! Klaim hadiah Anda sekarang sebelum kedaluwarsa.</p>
+<p><a href="https://bit.ly/3xYzAbc">Klaim hadiah</a></p>
+<p><a href="http://203.0.113.45:8080/promo/claim">https://www.tokopedia.com/promo</a></p>
+<p><a href="https://redirect.deals-weekly-news.example/r?url=http%3A%2F%2Fevil-landing.example%2Fx">Lihat penawaran</a></p>
+</body></html>

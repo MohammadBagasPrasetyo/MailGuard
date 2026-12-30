@@ -1,0 +1,34 @@
+Return-Path: <billing@invoice-center-docs.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=invoice-center-docs.example; dkim=pass header.i=@invoice-center-docs.example; dmarc=pass header.from=invoice-center-docs.example
+From: Accounts Receivable <billing@invoice-center-docs.example>
+To: finance@contoso-corp.example
+Subject: Invoice 88231 overdue - see attached
+Date: Mon, 30 Nov 2026 13:00:00 +0700
+Message-ID: <att-0006@invoice-center-docs.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY06"
+
+--BOUNDARY06
+Content-Type: text/plain; charset=UTF-8
+
+Please find the overdue invoice attached. Open the document and enable content to view it.
+
+--BOUNDARY06
+Content-Type: application/octet-stream; name="Invoice_88231.pdf.exe"
+Content-Disposition: attachment; filename="Invoice_88231.pdf.exe"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDLVBMQUNFSE9MREVS
+--BOUNDARY06
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12; name="Statement.xlsm"
+Content-Disposition: attachment; filename="Statement.xlsm"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDLVBMQUNFSE9MREVS
+--BOUNDARY06
+Content-Type: application/zip; name="documents.zip"
+Content-Disposition: attachment; filename="documents.zip"
+Content-Transfer-Encoding: base64
+
+U1lOVEhFVElDLVBMQUNFSE9MREVS
+--BOUNDARY06--

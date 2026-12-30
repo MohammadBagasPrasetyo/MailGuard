@@ -1,0 +1,39 @@
+html, body { margin: 0; background: #0b0d10; }
+body { width: 420px; min-height: 260px; max-height: 600px; overflow-y: auto; }
+#app { padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+
+.pp-head { display: flex; align-items: center; gap: 10px; border-bottom: 3px solid var(--line); padding-bottom: 10px; }
+.pp-head .mg-logo { width: 30px; height: 30px; }
+.pp-title { font: 900 20px/1 var(--display); letter-spacing: .03em; text-transform: uppercase; }
+.pp-sub { color: var(--muted); font: 700 10px var(--mono); letter-spacing: .12em; text-transform: uppercase; margin-top: 3px; }
+.pp-head .grow { flex: 1; }
+
+.pp-status { display: flex; gap: 8px; align-items: center; justify-content: space-between; padding: 8px 10px; border: 2px solid var(--border); background: var(--surface); font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: .04em; }
+.pp-status .dot { width: 10px; height: 10px; background: var(--info); display: inline-block; margin-right: 8px; }
+.pp-status.ok { border-color: var(--low); }
+.pp-status.ok .dot { background: var(--low); }
+.pp-status.warn { border-color: var(--moderate); }
+.pp-status.warn .dot { background: var(--moderate); }
+
+.pp-row { display: flex; gap: 8px; }
+.pp-row .mg-btn { flex: 1; text-align: center; padding: 12px; font-size: 14px; }
+
+.pp-msg { padding: 8px 10px; border: 2px solid var(--border); background: var(--surface); color: var(--text); margin: 0; }
+.pp-msg.err { color: var(--high); border-color: var(--high); }
+
+.pp-card { border: 2px solid var(--border); background: var(--surface); padding: 10px 12px; }
+.pp-card h2 { margin: 0 0 8px; font: 800 11px var(--mono); text-transform: uppercase; letter-spacing: .14em; color: var(--accent); }
+.pp-card h2::before { content: "▌"; margin-right: 6px; }
+.pp-last { display: flex; align-items: center; gap: 12px; }
+.pp-last-score { font: 900 30px var(--display); min-width: 54px; color: var(--lv); }
+
+.pp-stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.pp-stat { text-align: center; background: var(--bg); border: 2px solid var(--border); padding: 7px 2px; }
+.pp-stat b { display: block; font: 900 18px var(--display); }
+.pp-stat span { font: 700 10px var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.pp-stat.safe b { color: var(--low); }
+.pp-stat.susp b { color: var(--moderate); }
+.pp-stat.phish b { color: var(--high); }
+.pp-stat.crit b { color: var(--critical); }
+
+.pp-foot { display: flex; justify-content: space-between; color: var(--muted); font: 11px var(--mono); }

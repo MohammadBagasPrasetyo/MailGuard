@@ -1,0 +1,18 @@
+Return-Path: <bounce-77@em.newsletter-example.example>
+Authentication-Results: mx.google.com; spf=pass smtp.mailfrom=em.newsletter-example.example; dkim=pass header.i=@newsletter-example.example; dmarc=pass header.from=newsletter-example.example
+From: Example Weekly <hello@newsletter-example.example>
+To: budi@contoso-corp.example
+Subject: Edisi minggu ini: 5 tips produktivitas + diskon 20%
+Date: Mon, 30 Nov 2026 08:00:00 +0700
+Message-ID: <news-0009@newsletter-example.example>
+List-Unsubscribe: <https://em.newsletter-example.example/unsub/abc>
+MIME-Version: 1.0
+Content-Type: text/html; charset=UTF-8
+
+<html><body>
+<h2>5 tips produktivitas</h2>
+<p>Baca artikel lengkap kami dan dapatkan diskon 20% untuk langganan tahunan. Penawaran berakhir akhir bulan.</p>
+<p><a href="https://em.newsletter-example.example/click/abc123?u=blog-post">Baca artikel</a></p>
+<p><a href="https://www.newsletter-example.example/pricing">Lihat harga</a></p>
+<p><a href="https://em.newsletter-example.example/unsub/abc">Berhenti berlangganan</a></p>
+</body></html>

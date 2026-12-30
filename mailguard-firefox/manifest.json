@@ -1,0 +1,115 @@
+{
+  "manifest_version": 3,
+  "name": "MailGuard – Email Phishing Detection",
+  "short_name": "MailGuard",
+  "version": "1.0.0",
+  "description": "Local-first phishing, spoofing and malicious-link analysis for emails opened in Gmail, Outlook, Yahoo, Zoho and opt-in company webmail, with highlighter-pen marks on risky links. Multi-layer heuristic engine with optional, consent-based threat intelligence.",
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "action": {
+    "default_title": "MailGuard",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png",
+      "48": "assets/icon-48.png"
+    }
+  },
+  "background": {
+    "scripts": [
+      "background/service-worker.js"
+    ],
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://outlook.office.com/*",
+        "https://outlook.office365.com/*",
+        "https://outlook.live.com/*",
+        "https://outlook.cloud.microsoft/*",
+        "https://mail.yahoo.com/*",
+        "https://mail.zoho.com/*",
+        "https://mail.zoho.eu/*",
+        "https://mail.zoho.in/*",
+        "https://mail.zoho.com.au/*",
+        "https://mail.zoho.jp/*"
+      ],
+      "js": [
+        "ui/report-view.js",
+        "content/dom-features.js",
+        "content/site-adapters.js",
+        "content/email-extractor.js",
+        "content/highlighter.js",
+        "content/email-observer.js",
+        "content/panel.js",
+        "content/mail-detector.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false,
+      "css": [
+        "ui/highlight.css"
+      ]
+    }
+  ],
+  "options_page": "dashboard/dashboard.html",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://outlook.office.com/*",
+    "https://outlook.office365.com/*",
+    "https://outlook.live.com/*",
+    "https://outlook.cloud.microsoft/*",
+    "https://mail.yahoo.com/*",
+    "https://mail.zoho.com/*",
+    "https://mail.zoho.eu/*",
+    "https://mail.zoho.in/*",
+    "https://mail.zoho.com.au/*",
+    "https://mail.zoho.jp/*"
+  ],
+  "optional_permissions": [
+    "webRequest"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "https://safebrowsing.googleapis.com/*",
+    "https://www.virustotal.com/*",
+    "https://urlhaus-api.abuse.ch/*",
+    "https://checkurl.phishtank.com/*",
+    "https://api.abuseipdb.com/*",
+    "https://rdap.org/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; base-uri 'none'"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "ui/mailguard.css"
+      ],
+      "matches": [
+        "https://*/*"
+      ]
+    }
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "mailguard@mailguard.local",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  }
+}

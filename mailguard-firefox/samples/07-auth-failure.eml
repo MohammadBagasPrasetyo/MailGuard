@@ -1,0 +1,13 @@
+Return-Path: <mailer@bulk-sender-relay.example>
+Received: from relay1.bulk-sender-relay.example (relay1.bulk-sender-relay.example [198.51.100.9]) by mx.google.com; Mon, 30 Nov 2026 14:00:00 +0700 (WIB)
+Received: from workstation (unknown [192.0.2.55]) by relay1.bulk-sender-relay.example; Mon, 30 Nov 2026 13:59:58 +0700 (WIB)
+Authentication-Results: mx.google.com; spf=fail (google.com: domain of hr@contoso-corp.example does not designate 198.51.100.9 as permitted sender) smtp.mailfrom=mailer@bulk-sender-relay.example; dkim=fail header.i=@contoso-corp.example; dmarc=fail (p=REJECT) header.from=contoso-corp.example
+From: HR Department <hr@contoso-corp.example>
+To: budi@contoso-corp.example
+Subject: Pembaruan kebijakan cuti
+Date: Mon, 30 Nov 2026 13:59:50 +0700
+Message-ID: <auth-0007@bulk-sender-relay.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Halo, mohon baca kebijakan cuti terbaru pada intranet. Tidak ada tindakan lain yang diperlukan.

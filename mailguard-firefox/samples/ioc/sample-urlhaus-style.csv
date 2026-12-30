@@ -1,0 +1,4 @@
+# URLhaus-style export (synthetic)
+# id,dateadded,url,url_status,last_online,threat,tags,urlhaus_link,reporter
+1001,2026-12-01 10:00:00,http://secure-verify-center.top/collect.php,online,2026-12-02,malware_download,"phish,demo",https://urlhaus.abuse.ch/url/1001/,demo
+1002,2026-12-01 11:30:00,http://evil-landing.example/x/payload.bin,online,2026-12-02,malware_download,demo,https://urlhaus.abuse.ch/url/1002/,demo
